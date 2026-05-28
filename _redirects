@@ -1,0 +1,7 @@
+/*
+  FitAI Netlify Redirects
+  All routes → index.html for single-page app
+*/
+/login    /login.html   200
+/check    /setup-check.html  200
+/*        /index.html   200
